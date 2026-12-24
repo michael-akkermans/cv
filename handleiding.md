@@ -12,7 +12,7 @@ Het cv staat in markdown in `README.md`; een script maakt er een pdf van.
 Vanuit de repo-root van `~/os`, omdat het script de Python-omgeving daar gebruikt:
 
 ```bash
-uv run cv/pdf_maken.py
+uv run cv/make_pdf.py
 ```
 
 Het script stopt met een fout als de pdf langer is dan twee pagina's, of als een

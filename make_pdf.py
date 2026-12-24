@@ -1,6 +1,6 @@
 """Maakt van README.md, het cv in markdown, een pdf en controleert die.
 
-Gebruik, vanuit de repo-root van ~/os: uv run cv/pdf_maken.py
+Gebruik, vanuit de repo-root van ~/os: uv run cv/make_pdf.py
 
 De pdf mag maximaal MAX_PAGINAS pagina's hebben, en elk woord uit het cv moet
 heel uit de pdf te lezen zijn; anders stopt het script met exitcode 1.
