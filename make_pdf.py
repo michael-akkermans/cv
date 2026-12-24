@@ -1,6 +1,6 @@
 """Build a pdf from README.md, the cv in markdown, and check it.
 
-Usage, from the repo root of ~/os: uv run cv/make_pdf.py
+Usage, from the repo root: uv run make_pdf.py
 
 The pdf may have at most MAX_PAGES pages, and every word of the cv must be readable in one piece
 from the pdf; otherwise the script exits with 1.

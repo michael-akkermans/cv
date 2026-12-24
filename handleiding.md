@@ -9,10 +9,10 @@ Het cv staat in markdown in `README.md`; een script maakt er een pdf van.
 
 ## Pdf maken
 
-Vanuit de repo-root van `~/os`, omdat het script de Python-omgeving daar gebruikt:
+Vanuit de repo-root:
 
 ```bash
-uv run cv/make_pdf.py
+uv run make_pdf.py
 ```
 
 Het script stopt met een fout als de pdf langer is dan twee pagina's, of als een
@@ -21,5 +21,5 @@ woord niet heel uit de pdf te lezen is.
 ## Tests
 
 ```bash
-uv run pytest cv -o testpaths=cv --cov=cv --cov-branch --cov-fail-under=100
+uv run pytest
 ```
